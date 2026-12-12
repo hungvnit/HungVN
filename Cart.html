@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cart</title>
+<link href="css/bootstrap-4.4.1.css" rel="stylesheet">
+<link href="FONT/AwesomeFree/css/all.min.css" rel="stylesheet" type="text/css">
+<link href="css/MyStyle.css" rel="stylesheet" type="text/css">
+</head>
+
+<body id="Top">
+<!-- HEADER -->
+<div class="container-xl">
+    <div class="row">
+        <div class="col-md-3 col-2 HEAD">
+            <a href="Login.html"><i class="fas fa-user float-left mr-3 mb-3 Login" title="LOGIN"></i></a>
+            <a href="Sitemap.html"><i class="fas fa-map-marker-alt Sitemap" title="SITEMAP"></i></a>
+        </div>
+        <div class="col-md-6 col-8 mx-auto">
+            <a href="Home.html"><img src="image/HEAD/Logo.png" class="img-fluid mx-auto d-block" alt="Logo"></a>
+        </div>
+        <div class="col-md-3 col-2 HEAD">
+            <a href="Cart.html"><i class="fas fa-shopping-bag ml-3 mb-3 float-right" title="CART"></i><b class="Cart">0</b></a>
+            <a href="#"><i class="fas fa-search float-right Search"></i></a>
+        </div>
+    </div>
+</div>
+    
+<!-- MENU -->
+<nav class="navbar navbar-expand-md">
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent1" aria-controls="navbarSupportedContent1" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"><i class="fas fa-bars"></i></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent1">
+        <ul class="navbar-nav mr-auto mx-auto">
+            <li class="nav-item"><a class="nav-link" href="Home.html">HOME</a></li>
+            <li class="nav-item"><a class="nav-link" href="AboutUs.html">ABOUT US</a></li>
+            
+            <li class="nav-item dropdown NavDrop">
+                <a class="nav-link" href="Learning.html" id="navbarDropdown1" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">LEARNING</a>
+                <div class="dropdown-menu NavDropLearning" aria-labelledby="navbarDropdown1">
+                    <a class="dropdown-item" href="Html.html">HTML</a>
+                    <a class="dropdown-item" href="Css.html">CSS</a>
+                    <a class="dropdown-item" href="Bootstrap.html">BOOTSTRAP</a>
+                    <a class="dropdown-item" href="Jquery.html">JQUERY</a>
+                </div>
+            </li>
+
+            <li class="nav-item"><a class="nav-link" href="Gallery.html">GALLERY</a></li>
+            <li class="nav-item"><a class="nav-link" href="Contact.html">CONTACT</a></li>
+
+            <li class="nav-item dropdown NavDrop">
+                <a class="nav-link active" href="Software.html" id="navbarDropdown2" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">SOFTWARE</a>
+                <div class="dropdown-menu NavDropSoftware" aria-labelledby="navbarDropdown2">
+                    <a class="dropdown-item" href="Mac.html">MAC</a>
+                    <a class="dropdown-item" href="Win.html">WIN</a>
+                </div>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Line -->
+<div class="container-fluid">
+    <img src="image/Home/Line.png" class="img-fluid mx-auto d-block mt-5" alt="Line">
+</div>
+
+<!-- CONTENT -->
+<div class="container-xl">
+    <div class="row mCA">
+        <div class="col-md-4 col-6 mb-5">
+            <img src="image/Cart/SP1.png" class="img-fluid w-100" alt="SP1">
+        </div>
+        <div class="col-md-8 col-sm-6 col-12 order-sm-0 order-1">
+            <h1>PRODUCT NAME</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Velit non consequuntur molestiae magnam repellendus porro!</p>
+            <h1 class="CAPrice"></h1>
+        </div>
+        <div class="col-md-4 col-6 mr-md-0 mr-sm-5 mr-0">
+            <div class="CAMinus"><i class="fas fa-minus"></i></div>
+            <div class="CANum">1</div>
+            <div class="CAPlus"><i class="fas fa-plus"></i></div>
+        </div>
+        <div class="col-md-4 col-6 offset-md-4 offset-0 mb-5 mt-md-0 mt-5">
+            <div class="CARem BorderHVNActive">REMOVE</div>
+        </div>
+        <div class="col-md-4 col-6 order-md-0 order-1">
+            <div class="CAPText">TOTAL PRICES</div>
+        </div>
+        <div class="col-md-4 col-6 order-md-0 order-1">
+            <div class="CATotal"></div>
+        </div>
+        <div class="col-md-4 col-6 mt-md-0 mt-5">
+            <div class="CABuy BorderHVN"><i class="fas fa-shopping-cart"></i> BUY</div>
+        </div>
+    </div>
+    
+    <div class="row mCA">
+        <div class="col-md-4 col-6 mb-5">
+            <img src="image/Cart/SP2.png" class="img-fluid w-100" alt="SP2">
+        </div>
+        <div class="col-md-8 col-sm-6 col-12 order-sm-0 order-1">
+            <h1>PRODUCT NAME</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Velit non consequuntur molestiae magnam repellendus porro!</p>
+            <h1 class="CAPrice"></h1>
+        </div>
+        <div class="col-md-4 col-6 mr-md-0 mr-sm-5 mr-0">
+            <div class="CAMinus"><i class="fas fa-minus"></i></div>
+            <div class="CANum">1</div>
+            <div class="CAPlus"><i class="fas fa-plus"></i></div>
+        </div>
+        <div class="col-md-4 col-6 offset-md-4 offset-0 mb-5 mt-md-0 mt-5">
+            <div class="CARem BorderHVNActive">REMOVE</div>
+        </div>
+        <div class="col-md-4 col-6 order-md-0 order-1">
+            <div class="CAPText">TOTAL PRICES</div>
+        </div>
+        <div class="col-md-4 col-6 order-md-0 order-1">
+            <div class="CATotal"></div>
+        </div>
+        <div class="col-md-4 col-6 mt-md-0 mt-5">
+            <div class="CABuy BorderHVN"><i class="fas fa-shopping-cart"></i> BUY</div>
+        </div>
+    </div>
+    
+    <hr class="CALine">
+    
+    <div class="col-8 BorderHVNActive mx-auto CAPay" data-toggle="modal" data-target="#CAModal">PAY NOW</div>
+</div>
+    
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 Copyright order-2">
+                <img src="image/FOOT/Copyright.png" class="img-fluid" alt="Copyright">
+            </div>
+            <div class="col-md-4 Social order-md-2 m-md-0 mt-4 mb-4">
+                <a href="#"><i class="fab fa-facebook-square"></i></a>
+                <a href="#"><i class="fab fa-google-plus-square ml-3"></i></a>
+                <a href="#"><i class="fab fa-youtube ml-3"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<a href="#Top" id="Arrow"><i class="far fa-arrow-alt-circle-up"></i></a>
+
+<!-- The Modal -->
+<div class="modal" id="CAModal">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title">Your Bill</h1>
+                <button class="close" data-dismiss="modal">
+                    <i class="fas fa-shopping-basket"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p>THANK YOU.</p>
+                <p class="CASum"></p>
+                <p>SEE YOU AGAIN!</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/jquery-3.4.1.min.js"></script>
+<script src="js/popper.min.js"></script> 
+<script src="js/bootstrap-4.4.1.js"></script>
+<script src="js/MyCode.js"></script>
+</body>
+</html>

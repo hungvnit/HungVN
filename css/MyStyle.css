@@ -1,0 +1,1397 @@
+@charset "UTF-8";
+@import url("../webfonts/Nista/stylesheet.css");
+
+/*
+*-2: 5px  ~ .5rem
+*-3: 10px ~ 1rem
+*-4: 15px ~ 1.5rem
+*-5: 30px ~ 3rem
+*/
+
+html, body {
+    color: #FFFFFF;
+    text-align: justify;
+    text-justify: inter-word;
+    font: 10px Nista;
+    line-height: 2.4rem;
+    background-color: #0B4E41;
+}
+h1 {
+    color: #EAC016;
+    font-size: 2.4rem;
+    margin-bottom: 2.4rem;
+}
+p {
+    font-size: 1.6rem;
+    margin-bottom: 1.6rem;
+}
+a, i {
+    color: #FFFFFF !important;
+    text-decoration: none !important;
+    outline: none;
+    transition: all .3s;
+}
+.BorderHVN {
+    border: 2px solid transparent;
+    background: linear-gradient(#0B4E41, #0B4E41) padding-box,
+                linear-gradient(135deg, #FFFFFF 0%, #0B4E41 30%, #FFFFFF 70%, #0B4E41 100%) border-box;
+}
+.BorderHVNActive {
+    border: 2px solid transparent;
+    background: linear-gradient(#A93641, #A93641) padding-box,
+                linear-gradient(135deg, #FFFFFF 0%, #0B4E41 30%, #FFFFFF 70%, #0B4E41 100%) border-box;
+    transition: all .3s;
+}
+.BorderHVNActive:hover {
+    border-color: #FFFFFF;
+}
+
+
+
+/*** CSS HEAD ***/
+.HEAD {
+    margin-top: 2rem;
+    height: 11rem;
+}
+.HEAD i {
+    width: 5rem;
+    border: 2px solid #FFFFFF;
+    font-size: 3rem;
+    text-align: center;
+    line-height: 4.6rem;
+    background: #EAC016;
+    border-radius: 15px 0px;
+}
+.HEAD .Login, .HEAD .Search {
+    border-radius: 0px 15px;
+}
+.HEAD i:hover {
+    background: #8DC63F;
+}
+.HEAD .Cart {
+    position: absolute;
+    top: -10px;
+    right: 4px;
+    text-align: center;
+    border-radius: 50%;
+    border: 1px solid #FFFFFF;
+    font-size: 1.2rem;
+    width: 2.6rem;
+    background: #8DC63F;
+}
+.bs-tooltip-bottom .arrow::before, .bs-tooltip-auto[x-placement^="bottom"] .arrow::before {
+    border-bottom-color: #8DC63F;
+}
+.bs-tooltip-right .arrow::before, .bs-tooltip-auto[x-placement^="right"] .arrow::before {
+    border-right-color: #8DC63F;
+}
+.bs-tooltip-left .arrow::before, .bs-tooltip-auto[x-placement^="left"] .arrow::before {
+    border-left-color: #8DC63F;
+}
+.tooltip-inner {
+    background: #8DC63F;
+    font-size: 1.2rem;
+}
+
+
+/*** CSS MENU ***/
+.navbar.navbar-expand-md {
+    padding: 0px;
+}
+#navbarSupportedContent1 .navbar-nav.mr-auto .nav-item {
+    padding: 0px;
+    width: calc(100vw/6);
+    font-size: 2vw;
+}
+.navbar-nav.mr-auto .nav-item .nav-link,
+.nav-item.dropdown .dropdown-menu .dropdown-item {
+    padding: 0px;
+    text-align: center;
+    line-height: 6vw;
+    background: #A93641;
+    border: 2px solid #0B4E41;
+}
+.navbar-nav.mr-auto .nav-item .nav-link,
+.nav-item.dropdown .dropdown-menu .dropdown-item,
+.nav-item.dropdown .dropdown-menu.NavDropLearning .dropdown-item:nth-child(3) {
+    border-radius: 2.5vw 0px;
+}
+.navbar-nav.mr-auto .nav-item:nth-child(odd) .nav-link,
+.nav-item.dropdown .dropdown-menu .dropdown-item:nth-child(odd),
+.nav-item.dropdown .dropdown-menu.NavDropLearning .dropdown-item:nth-child(4) {
+    border-radius: 0px 2.5vw;
+}
+.navbar-nav.mr-auto .nav-item:hover .nav-link,
+.nav-item.dropdown .dropdown-menu .dropdown-item:hover {
+    background: #EAC016;
+}
+.navbar-nav.mr-auto .nav-item .nav-link.active,
+.nav-item .dropdown-menu .dropdown-item.active,
+.HEAD .active {
+    background: #8DC63F;
+}
+
+/* Menu Dropdown */
+.navbar-nav.mr-auto .nav-item.dropdown .dropdown-menu {
+    border: 0px;
+    margin: 0px;
+    padding: 0px;
+    background: none;
+    font-size: 1.6vw;
+}
+.navbar-nav.mr-auto .nav-item.dropdown .dropdown-menu.NavDropLearning {
+    margin: 0px -25%;
+    width: 150%;
+}
+.nav-item.dropdown .dropdown-menu.NavDropLearning .dropdown-item {
+    clear: none;
+    float: left;
+    width: 50%;
+}
+.navbar-nav.mr-auto .nav-item.dropdown .dropdown-menu.NavDropSoftware {
+    margin: 0px 12.5%;
+    width: 75%;
+}
+
+
+/*** CSS CONTENT ***/
+
+/* Slider Carousel */
+#carouselExampleIndicators1 {
+    margin: 8rem 0px 6rem;
+}
+#carouselExampleIndicators1 .carousel-indicators li {
+    background: #EAC016;
+    border-radius: 5px 0px;
+    border: 0px solid #FFFFFF;
+    width: 6rem;
+    height: 1rem;
+    opacity: 1;
+}
+#carouselExampleIndicators1 .carousel-indicators .active {
+    background: #8DC63F;
+}
+
+/* Video */
+.Video {
+    border-radius: 5rem 0px;
+}
+
+/* Text */
+.HText {
+    padding: 4rem;
+    height: 415px;
+    border-radius: 0px 5rem;
+}
+
+/* Carousel Vertical SOFTWARE And LEARNING */
+.vSOFT .carousel-item-next.carousel-item-left,
+.vSOFT .carousel-item-prev.carousel-item-right,
+.vLEARNING .carousel-item-next.carousel-item-left,
+.vLEARNING .carousel-item-prev.carousel-item-right {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+}
+.vSOFT .carousel-item-next, .vSOFT .carousel-item-right {
+    -webkit-transform: translate3d(0, -100%, 0);
+    transform: translate3d(0, -100% 0);
+}
+.vSOFT .carousel-item-prev, .vSOFT .carousel-item-left {
+    -webkit-transform: translate3d(0, 100%, 0);
+    transform: translate3d(0, 100%, 0);
+}
+.vLEARNING .carousel-item-next, .vLEARNING .carousel-item-right {
+    -webkit-transform: translate3d(0, 100%, 0);
+    transform: translate3d(0, 100% 0);
+}
+.vLEARNING .carousel-item-prev, .vLEARNING .carousel-item-left {
+    -webkit-transform: translate3d(0, -100%, 0);
+    transform: translate3d(0, -100%, 0);
+}
+
+
+/*** CSS FOOT ***/
+footer {
+    margin-top: 8rem;
+    padding: 1vw 0px;
+    background: #EAC016;
+    border-top-left-radius: 5rem;
+    border-top-right-radius: 5rem;
+}
+.Social {
+    display: flex;
+    justify-content: flex-end;
+}
+.Social i {
+    width: 5rem;
+    border: 2px solid #FFFFFF;
+    font-size: 3rem;
+    text-align: center;
+    line-height: 4.6rem;
+    background: #EAC016;
+    border-radius: 0px 15px;
+}
+.Social i:hover {
+    background: #A93641;
+}
+
+
+/*** CSS BACK TO TOP ***/
+#Arrow i {
+    position: fixed;
+    bottom: 8rem;
+    left: 48.5%;
+    font-size: 3rem;
+    display: none;
+}
+#Arrow i:hover {
+    color: #A93641 !important;
+}
+
+
+
+/*================== MEDIA DESKTOP LARGE ==================*/
+@media screen and (min-width:1360px) {
+    /* Menu */
+    #navbarSupportedContent1 .navbar-nav.mr-auto .nav-item {
+        max-width: 22rem;
+        font-size: 2.4rem;
+    }
+    .navbar-nav.mr-auto .nav-item .nav-link {
+        line-height: 8rem;
+    }
+    .navbar-nav.mr-auto .nav-item .nav-link,
+    .nav-item.dropdown .dropdown-menu .dropdown-item,
+    .nav-item.dropdown .dropdown-menu.NavDropLearning .dropdown-item:nth-child(3) {
+        border-radius: 3rem 0px;
+    }
+    .navbar-nav.mr-auto .nav-item:nth-child(odd) .nav-link,
+    .nav-item.dropdown .dropdown-menu .dropdown-item:nth-child(odd),
+    .nav-item.dropdown .dropdown-menu.NavDropLearning .dropdown-item:nth-child(4) {
+        border-radius: 0px 3rem;
+    }
+    .navbar-nav.mr-auto .nav-item.dropdown .dropdown-menu {
+        font-size: 2rem;
+    }
+    .nav-item.dropdown .dropdown-menu .dropdown-item {
+        line-height: 7.6rem;
+    }
+    
+    /*** Back To Top ***/
+    #Arrow i {
+        bottom: 10rem;
+    }
+}
+
+
+
+/*================== MEDIA DESKTOP SMALL ==================*/
+@media screen and (max-width:1199px) {
+    /*** Content ***/
+    .HText {
+        height: 96%;
+    }
+    .HText .Hidden {
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+    }
+}
+
+
+
+/*================== MEDIA TABLE ==================*/
+@media screen and (max-width:991px) {
+    /*** Content ***/
+    .HText {
+        padding: 2rem;
+    }
+    .HText .Hidden {
+        display: none;
+    }
+}
+
+
+
+/*================== MEDIA MOBILE ==================*/
+@media screen and (max-width:767px) {
+    /*** Menu ***/
+    .navbar.navbar-expand-md .navbar-toggler {
+        background-color: #EAC016;
+        border: 2px solid #FAFAFA;
+        border-radius: 15px 0px;
+        padding: 1.3rem;
+        margin-left: 1.5rem;
+        transition: all .3s;
+    }
+    .navbar.navbar-expand-md .navbar-toggler:hover {
+        background-color: #8DC63F;
+    }
+    .navbar-toggler .navbar-toggler-icon .far.fa-bars {
+        font-size: 3rem;
+        margin-left: -3px;
+        margin-top: -6px;
+    }
+    .navbar-nav.mr-auto .nav-item.dropdown .dropdown-menu {
+        position: absolute;
+        top: 0px;
+        margin-left: 100% !important;
+    }
+    .navbar-nav.mr-auto .nav-item.dropdown .dropdown-menu.NavDropSoftware {
+        width: 150%;
+    }
+    .nav-item.dropdown .dropdown-menu.NavDropSoftware .dropdown-item {
+        clear: none;
+        float: left;
+        width: 50%;
+    }
+    
+    /*** Content ***/
+    .HText {
+        padding: 4rem;
+    }
+    .HText .Hidden {
+        display: block;
+    }
+    
+    /*** Footer ***/
+    .Social, .Copyright {
+        display: flex;
+        justify-content: center;
+    }
+    
+    /*** Back To Top ***/
+    #Arrow i {
+        bottom: 15rem;
+    }
+}
+
+
+
+
+
+/****************** THE ABOUTUS PAGE ******************/
+.mAU {
+    margin: 8rem 0px;
+}
+.AUEye {
+    margin-top: -8.5%;
+    margin-bottom: -5.5%;
+    z-index: 10;
+}
+.AUVision, .AUMission, .AUCompany, .AUStrategy {
+    position: absolute;
+    top: 0px;
+    padding: 4rem;
+}
+.AUMission, .AUStrategy {
+    direction: rtl;
+}
+
+/*** Hover ***/
+.AUCompany, .AUStrategy {
+    perspective: 500px;
+    cursor: pointer;
+}
+.AUF, .AUB {
+    transition: all .5s;
+    z-index: 10;
+    float: left;
+}
+.AUB {
+    z-index: 1;
+    transform: rotateY(-180deg);
+    margin-top: -52.1%;
+    backface-visibility: hidden;
+}
+
+
+
+/*================== MEDIA MOBILE ==================*/
+@media screen and (max-width:767px) {
+    .mAU {
+        max-width: 540px;
+    }
+    .AUK1, .AUK2 {
+        transform: rotateY(180deg);
+    }
+    .AUMission, .AUStrategy {
+        direction: ltr;
+    }
+}
+
+
+
+
+
+/****************** THE LEARNING PAGE ******************/
+.mLN {
+    margin-top: 8rem;
+    animation: LNRUN 5s;
+}
+@keyframes LNRUN {
+    0% {margin-left: -200%; opacity: 0;}
+    100% {margin-left: 0%; opacity: 1;}
+}
+.LNLink {
+    text-align: center;
+    font-size: 2.4vw;
+    margin-top: -12vw;
+    margin-bottom: 20vw;
+    animation: LNDISPLAY 7s;
+}
+@keyframes LNDISPLAY {
+    0% {transform: scale(0);}
+    90% {transform: scale(0);}
+    100% {transform: scale(1);}
+}
+.LNLink a:hover {
+    color: #EAC016 !important;
+}
+.LNRieng1, .LNRieng2 {
+    transform-origin: 75% 50%;
+    transform: rotate(90deg);
+}
+
+
+
+/*================== MEDIA DESKTOP LARGE ==================*/
+@media screen and (min-width:1360px) {
+    .LNLink {
+        font-size: 3rem;
+        margin-top: -14rem;
+        margin-bottom: 24rem;
+    }
+}
+
+/*================== MEDIA MOBILE SMALL ==================*/
+@media screen and (max-width:575px) {
+    .LNLink {
+        font-size: 1.4rem;
+        margin-top: -13vw;
+    }
+}
+
+
+
+
+
+/****************** THE CSS PAGE ******************/
+.mCS1 {
+    margin: 8rem 0px 6rem;
+}
+.mCS2 .CSThumb {
+    margin-bottom: 3rem;
+}
+.mCS2 h1 {
+    position: absolute;
+    top: 0px;
+    width: 90%;
+    padding: 10% 0px;
+    text-align: center;
+}
+.mCS2 p {
+    position: absolute;
+    top: 26%;
+    padding-left: 8%;
+    padding-right: 13%;
+}
+
+
+
+/*================== MEDIA MOBILE SMALL ==================*/
+@media screen and (max-width:575px) {
+    .mCS2 h1 {
+        width: 85%;
+        font-size: 2rem;   
+    }
+    .mCS2 .CSHidden {
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 6;
+        -webkit-box-orient: vertical;
+    }
+}
+
+
+
+
+
+/****************** THE HTML PAGE ******************/
+.mHL {
+    margin: 8rem 0px;
+}
+.HLACC {
+    margin-top: -57.5%;
+    margin-left: 8%;
+}
+.HLACC #accordion1 .card {
+    border: 0px;
+    background: none;
+}
+.HLACC .card-header, .HLACC .card-body {
+    margin-bottom: 10px;
+    border-radius: 1.5rem 0px;
+    transition: all .3s;
+}
+.HLACC .card-header:hover {
+    border-color: #FFFFFF;
+}
+.HLACC .card-header a {
+    color: #EAC016 !important;
+}
+.HLACC .card-body {
+    font-size: 1.6rem;
+    line-height: 2.4rem;
+    padding: 2rem;
+    border-radius: 0px 1.5rem;
+}
+
+
+
+/*================== MEDIA TABLE ==================*/
+@media screen and (max-width:991px) {
+    .HLACC .card h1 {
+        font-size: 2rem;
+    }  
+}
+
+
+
+/*================== MEDIA MOBILE ==================*/
+@media screen and (max-width:767px) {
+    .HLACC {
+        margin-top: 6rem;
+        margin-left: 8%;
+    }
+}
+
+
+
+
+
+/****************** THE SITEMAP PAGE ******************/
+.mSM {
+    margin: 8rem 0px;
+}
+.SMM1, .SMM2, .SMM3, .SMM4, .SMM5, .SMM6, .SMM7, .SMM8 {
+    height: 50px;
+    line-height: 50px;
+    font-size: 2.4vw;
+    text-align: center;
+}
+.SMM1 {
+    margin-top: -100.5%;
+}
+.SMM2 {
+    margin-top: -90.5%;
+}
+.SMM3 {
+    margin-top: -76%;
+}
+.SMM4 {
+    margin-top: -51.3%;
+}
+.SMM5 {
+    margin-top: -45.5%;
+}
+.SMM6 {
+    margin-top: -31%;
+}
+.SMR {
+    transform: rotate(90deg);
+}
+.SMM7 {
+    margin-top: -15.5%;
+}
+.SMM8 {
+    margin-top: -11%;
+}
+.SMC {
+    color: #EAC016 !important;
+}
+
+
+
+/*================== MEDIA DESKTOP LARGE ==================*/
+@media screen and (min-width:1360px) {
+    .SMM1, .SMM2, .SMM3, .SMM4, .SMM5, .SMM6, .SMM7, .SMM8 {
+        font-size: 3rem;
+    }
+}
+
+
+
+/*================== MEDIA MOBILE ==================*/
+@media screen and (max-width:767px) {
+    .SMM1 {
+        margin-top: -100%;
+    }
+    .SMM2 {
+        margin-top: -90%;
+    }
+    .SMM3 {
+        margin-top: -76%;
+    }
+    .SMM4 {
+        margin-top: -51.7%;
+    }
+    .SMM5 {
+        margin-top: -46%;
+    }
+    .SMM6 {
+        margin-top: -32%;
+    }
+    .SMM7 {
+        margin-top: -16.3%;
+    }
+    .SMM8 {
+        margin-top: -12%;
+    }
+}
+
+
+
+
+
+/****************** THE SOFTWARE PAGE ******************/
+.mSW {
+    margin: 8rem auto;
+    position: relative;
+}
+.SWM1, .SWM2, .SWM3, .SWM4, .SWM5, .SWM6 {
+    position: absolute;
+    transition: all .3s;
+}
+.SWM1 {
+    top: 3.32%;
+    left: 35.1%;
+    width: 29vw;
+    height: 29vw;
+    transform: rotate(45deg);
+    border-radius: 20%;
+}
+.SWM2, .SWM3 {
+    top: 26.6%;
+    width: 39vw;
+    height: 43.7vw;
+}
+.SWM2 {
+    left: 0.1%;
+    border-radius: 0px 10%;
+}
+.SWM3 {
+    right: 0.1%;
+    border-radius: 10% 0px;
+}
+.SWM4 {
+    top: 64.5%;
+    left: 37.4%;
+    width: 24.5vw;
+    height: 24.5vw;
+    transform: rotate(45deg);
+    border-radius: 20%;
+}
+.SWM5, .SWM6 {
+    top: 68.8%;
+    width: 22.3vw;
+    height: 35.1vw;
+}
+.SWM5 {
+    left: 8.6%;
+    border-radius: 15% 0px;
+}
+.SWM6 {
+    right: 8.6%;
+    border-radius: 0px 15%;
+}
+.SWM1:hover, .SWM4:hover {
+    transform: scale(.8)rotate(45deg);
+    opacity: 0;
+    background: rgba(141,198,63,0.60);
+}
+.SWM2:hover, .SWM3:hover, .SWM5:hover, .SWM6:hover {
+    transform: scale(.8);
+    opacity: 0;
+    background: rgba(141,198,63,0.60);
+}
+
+
+
+/*================== MEDIA DESKTOP LARGE ==================*/
+@media screen and (min-width:1360px) {
+    .mSW {
+        max-width: 1170px;
+    }
+    .SWM1 {
+        width: 348px;
+        height: 348px;
+    }
+    .SWM2, .SWM3 {
+        width: 468px;
+        height: 525px;
+    }
+    .SWM4 {
+        width: 295px;
+        height: 295px;
+    }
+    .SWM5, .SWM6 {
+        width: 270px;
+        height: 420px;
+    }
+}
+
+
+
+
+
+/****************** THE BOOTSTRAP PAGE ******************/
+.mBS {
+    margin: 8rem auto 3rem;
+}
+.BSM {
+    margin-top: -8.8%;
+}
+.BSS01, .BSS02, .BSS03, .BSS04, .BSS05 {
+    opacity: 0;
+    cursor: pointer;
+}
+.BSS01 {
+    left: -100px;
+    animation: S01 1s forwards 1s;
+}
+.BSS02 {
+    top: -100px;
+    animation: S02 1s forwards 2s;
+}
+.BSS03 {
+    right: -100px;
+    animation: S03 1s forwards 3s;
+}
+.BSS04 {
+    bottom: -200px;
+    animation: S04 1s forwards 4s;
+}
+.BSS05 {
+    transform: scale(0);
+    animation: S05 1s forwards 5s;
+}
+@keyframes S01 {
+    100% {left: 0px; opacity: 1;}
+}
+@keyframes S02 {
+    100% {top: 0px; opacity: 1;}
+}
+@keyframes S03 {
+    100% {right: 0px; opacity: 1;}
+}
+@keyframes S04 {
+    100% {bottom: 0px; opacity: 1;}
+}
+@keyframes S05 {
+    100% {transform: scale(1); opacity: 1;}
+}
+
+
+
+/*================== MEDIA MOBILE SMALL ==================*/
+@media screen and (max-width:575px) {
+    .BSM {
+        margin-top: -18%;
+    }
+}
+
+
+
+
+
+/****************** THE LOGIN PAGE ******************/
+.mLG {
+    margin: 14rem 0px 5rem;
+}
+.LGBG {
+    border-radius: 0px 5rem;
+    padding: 50px 95px 0px;
+    font-size: 20px;
+}
+.LGDal {
+    margin-top: -23rem;
+}
+.LGMic {
+    margin-top: -38%;
+}
+.LGLogin .form-group {
+    margin-bottom: 4rem;
+}
+.LGLogin input, .LGLogin input:focus {
+    border: none;
+    background: none;
+    border-bottom: 1px dashed #FFFFFF;
+    font-size: 1.8rem;
+    color: #EAC016;
+    box-shadow: none;
+    margin-top: 1rem;
+}
+.btnLG1, .btnLG2, .btnLG3, .btnLG4 {
+    width: 49.2%;
+    height: 4.6rem;
+    color: #EAC016;
+    border-radius: 0px 15px;
+    cursor: pointer;
+    margin: 2rem auto 0px;
+}
+.btnLG2, .btnLG4 {
+    border-radius: 15px 0px;
+}
+.btnLG3, .btnLG4 {
+    border: 2px solid transparent;
+    background: linear-gradient(#8DC63F, #8DC63F) padding-box,
+                linear-gradient(135deg, #FFFFFF 0%, #0B4E41 30%, #FFFFFF 70%, #0B4E41 100%) border-box;
+    margin: 1rem auto;
+    transition: all .3s;
+    color: #FFFFFF;
+}
+.btnLG3:hover, .btnLG4:hover {
+    border-color: #FFFFFF;
+}
+.LGAccount {
+    margin-top: 8rem;
+    color: #8DC63F;
+}
+
+
+
+/*================== MEDIA TABLE ==================*/
+@media screen and (max-width:991px) {
+    .LGBG {
+        padding: 50px 50px 0px;
+    }
+    .LGMic {
+        margin-top: 25%;
+    }
+}
+
+
+
+
+
+/****************** THE CONTACT PAGE ******************/
+.mCT {
+    margin-top: 8rem;
+}
+.mCT, .CTTab {
+    max-width: 1360px;
+}
+.CTInfo, .CTForm {
+    border-radius: 5rem 0px;
+    padding: 6%;
+}
+.CTForm {
+    border-radius: 0px 5rem;
+}
+.CTInput {
+    border: none;
+    background: none;
+    border-bottom: 1px dashed #FFFFFF;
+    width: 71%;
+    color: #EAC016;
+    box-shadow: none;
+    margin-top: -1rem;
+}
+.btnCT1, .btnCT2, .btnCT3, .btnCT4 {
+    width: 35%;
+    height: 4.6rem;
+    color: #EAC016;
+    border-radius: 0px 15px;
+    cursor: pointer;
+    font-size: 2rem;
+    margin-top: 3rem;
+}
+.btnCT1, .btnCT2 {
+    margin-top: 7.6rem;
+    width: 49%;
+}
+.btnCT2, .btnCT4 {
+    border-radius: 15px 0px;
+}
+.CTTab ul {
+    border-bottom: 0px;
+}
+.CTTab li {
+    margin-right: 10px;
+}
+.CTTab li .nav-link {
+    text-align: center;
+    font-size: 2rem;
+    color: #EAC016 !important;
+    border-width: 2px;
+    border-radius: 15px 15px 0px 0px;
+    padding: 1rem 2rem;
+}
+.CTTab li .nav-link.active {
+    background: #A93641;
+}
+.CTTab .tab-content {
+    border-radius: 0px 5rem;
+    padding: 3%;
+}
+.CTTab .CTIcon {
+    font-size: 12vw;
+    float: right;
+    margin-top: -15%;
+    opacity: .3;
+    transform: rotate(-45deg);
+}
+
+
+
+/*================== MEDIA DESKTOP LARGE ==================*/
+@media screen and (min-width:1360px) {
+    .CTTab .CTIcon {
+        margin-top: -16rem;
+        font-size: 15rem;
+    }
+}
+
+
+
+/*================== MEDIA MOBILE SMALL ==================*/
+@media screen and (max-width:575px) {
+    .CTInfo, .CTForm {
+        padding: 6% 3%;
+    }
+    .CTTab li .nav-link {
+        width: 30rem;
+        margin-bottom: 5px;
+        text-align: left;
+    }
+}
+
+
+
+
+
+/****************** THE JQUERY PAGE ******************/
+.mJQ {
+    margin-top: 8rem;
+}
+.JQCon {
+    margin-top: -82%;
+}
+.JQSes h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    line-height: 4.6rem;
+    border-radius: 15px 0px;
+    transition: all .3s;
+    cursor: pointer;
+}
+.JQSes h1:nth-child(2n) {
+    border-radius: 0px 15px;
+}
+.JQSes h1:hover {
+    border-color: #FFFFFF;
+}
+.JQText {
+    margin-top: -21%;
+    left: 4%;
+    padding: 0px 3rem;
+}
+
+
+
+/*================== MEDIA MOBILE ==================*/
+@media screen and (max-width:767px) {
+    .JQSes h1 {
+        float: left;
+        margin-right: 10px;
+        width: 29%;
+        font-size: 20px;
+    }
+    .JQText {
+        margin-top: -35%;
+        padding: 0px 10%;
+    }
+}
+
+
+
+/*================== MEDIA MOBILE SMALL ==================*/
+@media screen and (max-width:575px) {
+    .JQSes h1 {
+        width: 44%;
+    }
+}
+
+
+
+
+
+/****************** THE MAC PAGE ******************/
+.mMC {
+    margin-top: 8rem;
+}
+.mMC .card {
+    background: none;
+    border: none;
+    margin-bottom: 3rem;
+}
+.mMC .card .MCThumb {
+    border-radius: 5rem 0px;
+    cursor: pointer;
+}
+.mMC .card:nth-child(2n) .MCThumb {
+    border-radius: 0px 5rem;
+}
+.mMC .card-img-top {
+    margin: 5rem auto 2rem;
+}
+.mMC .card-body {
+    padding: 3rem;
+}
+.mMC .card-text {
+    height: 100px;
+}
+.mMC a {
+    display: block;
+    padding: 3%;
+    text-align: center;
+    font-size: 2rem;
+    color: #EAC016 !important;
+    border-radius: 15px 0px;
+}
+.mMC .card:nth-child(2n) a {
+    border-radius: 0px 15px;
+}
+.MCPage {
+    margin: 8rem auto;
+}
+.MCPage .pagination {
+    justify-content: center;
+}
+.MCPage .page-item .page-link {
+    background: #EAC016;
+    font-size: 25px;
+    text-align: center;
+    margin: 0px 5px;
+    border: 2px solid #FFFFFF;
+    border-radius: 15px 0px !important;
+    width: 8rem;
+    line-height: 4rem;
+    padding: 0px;
+}
+.MCPage .page-item:nth-child(2n) .page-link {
+    border-radius: 0px 15px !important;
+}
+.MCThumb .MCIcon {
+    position: absolute;
+    top: 35%;
+    right: 15%;
+    text-align: center;
+    font-size: 3rem;
+    padding: 3%;
+    border-radius: 50%;
+    border: 2px solid #FFFFFF;
+    color: #8DC63F !important;
+    background: rgba(11,78,65,0.90);
+    opacity: 0;
+}
+.MCThumb:hover .MCIcon {
+    opacity: 1;
+}
+
+
+
+
+
+/****************** THE GALLERY PAGE ******************/
+.mGA {
+    margin: 8rem 0px;
+}
+.mGA .col-12 {
+	perspective: 2000px;
+    padding: 0px;
+}
+.mGA .col-12 .img-fluid {
+	position: absolute;
+    left: 5%;
+    top: 0px;
+    width: 90%;
+    transition: all .5s;
+    transform-origin: center top;
+	cursor: pointer;
+}
+.mGA .col-12 .img-fluid:nth-child(1) {
+    position: relative;
+    z-index: 10;
+}
+.GAMore div a {
+    border-radius: 0px 15px;
+    display: block;
+    text-align: center;
+    font-size: 2rem;
+    padding: 1rem;
+    color: #EAC016 !important;
+}
+.GAMore div:nth-child(2n) a {
+    border-radius: 15px 0px;
+}
+
+
+
+
+
+/****************** THE CART PAGE ******************/
+.mCA {
+    margin-top: 8rem;
+}
+.CAMinus, .CAPlus, .CANum, .CAPText, .CATotal, .CARem, .CABuy, .CAPay {
+    border-radius: 0px 15px;
+    line-height: 4.6rem;
+    font-size: 2rem;
+    text-align: center;
+}
+.CAMinus, .CAPlus, .CANum, .CAPText, .CATotal {
+    background: #EAC016;
+    border: 2px solid #FFFFFF;
+}
+.CAMinus, .CAPlus {
+    width: 25%;
+    min-width: 5rem;
+    float: left;
+}
+.CANum {
+    margin: 0px 5%;
+    width: 40%;
+    float: left;
+}
+.CANum, .CAPText, .CABuy {
+    border-radius: 15px 0px;
+}
+.CANum, .CAPText, .CATotal {
+    background: none;
+}
+.CAMinus, .CAPlus, .CARem, .CABuy, .CAPay {
+    cursor: pointer;
+}
+.CARem, .CABuy, .CAPay {
+    color: #EAC016;
+}
+.CALine {
+    margin: 6rem 0px;
+    border: 5px solid #8DC63F;
+}
+.CAPay {
+    margin-bottom: 12rem;
+}
+
+#CAModal .modal-content {
+    background: #0B4E41;
+    padding: 5px;
+    border: 10px groove #8DC63F;
+    border-radius: 5rem 0px;
+}
+#CAModal .modal-body p {
+    text-align: center;
+    font-size: 3.6rem;
+    line-height: 4rem;
+    margin: 2rem 0px;
+}
+#CAModal .modal-body .CASum {
+    color: #8DC63F;
+    font-size: 4.8rem;
+    margin: 5rem 0px;
+}
+
+
+
+
+
+/****************** THE WIN PAGE ******************/
+.mWN {
+    margin-top: 8rem;
+}
+.WNMore {
+    line-height: 4.6rem;
+    border-radius: 0px 15px;
+    text-align: center;
+    font-size: 2rem;
+    color: #EAC016;
+    cursor: pointer;
+}
+.WNP {
+    cursor: pointer;
+}
+.WNP .WNIcon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin: -8.5rem 0px 0px -8.5rem;
+    padding: 6rem;
+    font-size: 4rem;
+    color: #8DC63F !important;
+    background: rgba(11,78,65,0.90);
+    border-radius: 50%;
+    border: 2px solid #FFFFFF;
+    transform: scale(0)rotate(0deg);
+}
+.WNP:hover .WNIcon {
+    transform: scale(1)rotate(360deg);
+}
+
+
+
+
+
+/****************** THE GRID PAGE ******************/
+.mGR {
+    margin-top: 8rem;
+}
+#GRID {
+    perspective: 1000px;
+}
+#GRID img {
+    float: left;
+    width: 8.333%;
+    border: 1px solid #8DC63F;
+    cursor: pointer;
+}
+#GRID img:hover {
+    border: 1px solid #FFFFFF;
+}
+
+
+
+
+
+/****************** THE CAROUSEL 3D PAGE ******************/
+.mC3D {
+    margin: 20vw auto;
+    z-index: 10;
+    perspective: 1000px;
+}
+.Caro {
+    transform-style: preserve-3d;
+    height: 10rem;
+}
+#CaP {
+    position: absolute;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.CaCen {
+    margin-top: -40vw;
+    cursor: pointer;
+}
+
+
+
+/*================== MEDIA DESKTOP LARGE ==================*/
+@media screen and (min-width:1360px) {
+    .mC3D {
+        margin: 30rem auto;
+    }
+    .CaCen {
+        margin-top: -60rem;
+    }
+}
+
+
+
+/*================== MEDIA MOBILE ==================*/
+@media screen and (max-width:767px) {
+    .mC3D {
+        margin-top: 30vw;
+    }
+    .CaCen {
+        margin-top: -50vw;
+    }
+}
+
+
+
+
+
+/****************** THE CIRCLE PAGE ******************/
+.mCC {
+    margin: 8rem auto;
+    position: relative;
+    width: 100%;
+    height: 700px;
+}
+#CCR {
+    position: absolute;
+    width: 10%;
+	height: 12%;
+	border: 1px solid #EAC016;
+	border-radius: 15px 0px;
+	cursor: pointer;
+}
+
+
+
+/*================== MEDIA MOBILE ==================*/
+@media screen and (max-width:767px) {
+    #CCR {
+        width: 12%;
+        height: 8%;
+    }
+}
+
+
+
+
+
+/****************** THE DIAMOND PAGE ******************/
+.mDM {
+    margin: 8rem auto;
+    position: relative;
+	width: 80vw;
+	height: 80vw;
+}
+.DMR {
+    position: absolute;
+    padding: 0px;
+	left: 5%;
+	top: 45%;
+	width: 10%;
+	height: 10%;
+    background: #8DC63F;
+	cursor: pointer;
+}
+.Mask {
+    position: absolute;
+    left: 10%;
+	width: 80vw;
+	height: 80vw;
+    z-index: 50;
+	background: rgba(255,255,255,0.3);
+    cursor: pointer;
+}
+
+
+
+/*================== MEDIA DESKTOP LARGE ==================*/
+@media screen and (min-width:1360px) {
+    .mDM {
+        width: 1000px;
+        height: 1000px;
+    }
+    .Mask {
+        left: auto;
+        margin-left: -2vw;
+        width: 1200px;
+        height: 1000px;
+    }
+}
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,8 @@
+@font-face {
+	font-family: 'Nista';
+	src: url('BwNistaGrot-Rg.eot');
+	src: url('BwNistaGrot-Rg.eot?#iefix') format('embedded-opentype'),
+		url('BwNistaGrot-Rg.woff') format('woff'),
+		url('BwNistaGrot-Rg.ttf') format('truetype'),
+		url('BwNistaGrot-Rg.svg') format('svg');
+}
